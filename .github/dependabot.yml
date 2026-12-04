@@ -39,6 +39,12 @@ updates:
           - laravel-vite-plugin
           - '@tailwindcss/vite'
           - vitest
+      # playwright (editor) and @playwright/test (playground) must stay on one version:
+      # CI installs the browsers once, for the playground's version.
+      playwright:
+        patterns:
+          - playwright
+          - '@playwright/*'
     ignore:
       # TypeScript 7 (Go port) is not supported by the Vue/Svelte tooling yet.
       - dependency-name: typescript
