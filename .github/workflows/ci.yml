@@ -95,3 +95,13 @@ jobs:
           # Dependencies don't allow 8.6 yet.
           COMPOSER_IGNORE_PLATFORM_REQ: ${{ matrix.experimental && 'php+' || '' }}
       - run: composer test
+
+  tests-passed:
+    if: always()
+    needs:
+      - node
+      - e2e
+      - php
+    runs-on: ubuntu-latest
+    steps:
+      - run: '[[ "${{ !contains(needs.*.result, ''failure'') && !contains(needs.*.result, ''cancelled'') && !contains(needs.*.result, ''skipped'') }}" == "true" ]]'
