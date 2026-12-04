@@ -217,7 +217,7 @@ importers:
     devDependencies:
       '@vitest/browser-playwright':
         specifier: ^5.0.5
-        version: 5.0.5(playwright@1.64.1)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
+        version: 5.0.5(playwright@1.65.2)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
       happy-dom:
         specifier: ^21.0.4
         version: 21.0.4
@@ -225,8 +225,8 @@ importers:
         specifier: ^0.57.0
         version: 0.57.0
       playwright:
-        specifier: ^1.64.1
-        version: 1.64.1
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
@@ -260,7 +260,7 @@ importers:
         version: 6.3.0(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))
       '@vitest/browser-playwright':
         specifier: ^5.0.5
-        version: 5.0.5(playwright@1.64.1)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
+        version: 5.0.5(playwright@1.65.2)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
       monaco-editor:
         specifier: ^0.57.0
         version: 0.57.0
@@ -297,7 +297,7 @@ importers:
         version: 5.4.2(svelte@5.57.3(@typescript-eslint/types@8.74.0))(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
       '@vitest/browser-playwright':
         specifier: ^5.0.5
-        version: 5.0.5(playwright@1.64.1)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
+        version: 5.0.5(playwright@1.65.2)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
       monaco-editor:
         specifier: ^0.57.0
         version: 0.57.0
@@ -328,7 +328,7 @@ importers:
         version: 6.1.0(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vue@3.5.44(typescript@6.0.3))
       '@vitest/browser-playwright':
         specifier: ^5.0.5
-        version: 5.0.5(playwright@1.64.1)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
+        version: 5.0.5(playwright@1.65.2)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
       '@vue/test-utils':
         specifier: ^2.6.0
         version: 2.6.0(@vue/compiler-dom@3.5.44)(@vue/server-renderer@3.5.44)(vue@3.5.44(typescript@6.0.3))
@@ -382,8 +382,8 @@ importers:
         version: 3.5.44(typescript@6.0.3)
     devDependencies:
       '@playwright/test':
-        specifier: ^1.64.1
-        version: 1.64.1
+        specifier: ^1.65.2
+        version: 1.65.2
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.1
         version: 7.3.1(svelte@5.57.3(@typescript-eslint/types@8.74.0))(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))
@@ -689,8 +689,8 @@ packages:
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
 
-  '@playwright/test@1.64.1':
-    resolution: {integrity: sha512-IaYGml/nSOiZWROfPtuIL7neuu9qDOZ3TNvNljUIrhDMxiGTgPjzj/g9p9RxpS2tSepPDRY+UwAaEeiKtUvIAg==}
+  '@playwright/test@1.65.2':
+    resolution: {integrity: sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -1781,13 +1781,13 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  playwright-core@1.64.1:
-    resolution: {integrity: sha512-BC4s8y6SEVA6Q1rSxZTto8hI1KUI3xXlHGZgvGqP4IqPdI/a6FX9H29IDNz7vKo9l21b6LfYosScPL6M3xxyDQ==}
+  playwright-core@1.65.2:
+    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.64.1:
-    resolution: {integrity: sha512-HCrVhHr5QQuwYoswEUGTb7gGp522yflbv/ST8nF4sFWGuLjQCt17Q/EubpGGSNKYn1tsTCPZxqHhHCfVURu7UA==}
+  playwright@1.65.2:
+    resolution: {integrity: sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2567,9 +2567,9 @@ snapshots:
 
   '@oxc-project/types@0.160.0': {}
 
-  '@playwright/test@1.64.1':
+  '@playwright/test@1.65.2':
     dependencies:
-      playwright: 1.64.1
+      playwright: 1.65.2
 
   '@pnpm/deps.graph-sequencer@1100.0.1': {}
 
@@ -2828,11 +2828,11 @@ snapshots:
       vite: 8.4.0(@types/node@26.6.11)(yaml@2.9.1)
       vue: 3.5.44(typescript@6.0.3)
 
-  '@vitest/browser-playwright@5.0.5(playwright@1.64.1)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.0.5(playwright@1.65.2)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)':
     dependencies:
       '@vitest/browser': 5.0.5(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
       '@vitest/mocker': 5.0.5(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))
-      playwright: 1.64.1
+      playwright: 1.65.2
       tinyrainbow: 3.2.0
       vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-playwright@5.0.5)(happy-dom@21.0.4)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))
     transitivePeerDependencies:
@@ -3591,11 +3591,11 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  playwright-core@1.64.1: {}
+  playwright-core@1.65.2: {}
 
-  playwright@1.64.1:
+  playwright@1.65.2:
     dependencies:
-      playwright-core: 1.64.1
+      playwright-core: 1.65.2
 
   pngjs@7.0.0: {}
 
@@ -3863,7 +3863,7 @@ snapshots:
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.11
-      '@vitest/browser-playwright': 5.0.5(playwright@1.64.1)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.0.5(playwright@1.65.2)(vite@8.4.0(@types/node@26.6.11)(yaml@2.9.1))(vitest@5.1.2)
       happy-dom: 21.0.4
     transitivePeerDependencies:
       - msw
